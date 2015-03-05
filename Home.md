@@ -6,6 +6,7 @@ API:
 * [[Registration]]
 * [[Login/logout]]
 * [[Posts]]
+* [[Relationships]]
 
 Topics:
 
