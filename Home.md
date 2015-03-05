@@ -2,10 +2,10 @@ Welcome to the socialdistribution wiki!
 
 API:
 
-* [[endpoints]]
-* [[registration]]
-* [[login/logout]]
-* [[posts]]
+* [[Endpoints]]
+* [[Registration]]
+* [[Login/logout]]
+* [[Posts]]
 
 Topics:
 
