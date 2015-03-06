@@ -1,5 +1,9 @@
 Welcome to the socialdistribution wiki!
 
+Django:
+
+* [[Managing Django]]
+
 API:
 
 * [[Endpoints]]
