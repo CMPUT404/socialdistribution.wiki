@@ -22,11 +22,7 @@ Response Body (JSON)
 }
 ```
 
-HTTP Response Codes
-
-* 200
-* 400
-
+HTTP Response Codes: (200, 400)
 
 ### User Logout (POST)
 
@@ -43,7 +39,4 @@ Response Body (JSON)
 }
 ```
 
-HTTP Response Codes:
-
-* 200
-* 400
+HTTP Response Codes: (200, 400)
