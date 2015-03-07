@@ -20,10 +20,7 @@ Errors:
  User not found
 }
 ```
-HTTP Response Codes:
-
-* 200
-* 400
+HTTP Response Codes: (200, 400)
 
 ### Author Friend Requests (GET)
 
@@ -47,10 +44,7 @@ Errors:
  User not found
 }
 ```
-HTTP Response Codes:
-
-* 200
-* 400
+HTTP Response Codes: (200, 400)
 
 ### Author Followers (GET)
 
@@ -74,7 +68,4 @@ Errors:
  User not found
 }
 ```
-HTTP Response Codes:
-
-* 200
-* 400
+HTTP Response Codes: (200, 400)
