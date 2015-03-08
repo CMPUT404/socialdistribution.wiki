@@ -17,4 +17,4 @@
 
 * GET /author/friends/{username}
 * GET /author/followers/{username}
-
+* POST /author/followers/{username}
