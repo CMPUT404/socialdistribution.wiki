@@ -1,19 +1,10 @@
-### User Login (POST)
+### User Login (GET)
 
 **Endpoint:** /author/login/
 
 **Required Headers:**
 
-* Content-Type: application/json
-
-Request Body (JSON)
-
-```javascript
-{
- "username":"bsmith",
- "password":"password"
-}
-```
+* Authorization: Basic username:password  (note: base64 encoded)
 
 Response Body (JSON)
 ```javascript
@@ -22,7 +13,7 @@ Response Body (JSON)
 }
 ```
 
-HTTP Response Codes: (200, 400)
+HTTP Response Codes: (200, 400, 401)
 
 ### User Logout (POST)
 
