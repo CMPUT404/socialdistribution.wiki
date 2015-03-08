@@ -14,7 +14,7 @@ Request Body (JSON)
  "email":"bsmith@example.org",
  "password":"password",
  "first_name":"bill",
- "last_name":"smith".
+ "last_name":"smith",
  "github_username":"awesomecoder",
  "bio":"I'm generic!"
 }
