@@ -12,6 +12,7 @@ API:
 * [[Posts]]
 * [[Relationships]]
 * [[Follow]]  
+* [[Comments]]
 
 Topics:
 
