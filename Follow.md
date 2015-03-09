@@ -85,7 +85,8 @@ HTTP Response Codes: (201, 400, 401)
 
 ### Get Friends (GET)
 
-Retrieves a list of friends for the given username
+Retrieves a list of friends for the given username.  
+Note that friend relationships cannot be explicitly created. They are automatically created when one user follows another and that user follows back. When this occurs the follower relationships are removed and a friend relationship is created. If one of these users unfollows the other the friend relationship is removed and a one way follower relationship is reinstated for the unfollowed user.  
 
 **Endpoint:** /author/friends/{username}
 
