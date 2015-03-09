@@ -1,8 +1,8 @@
-### Get Posts (GET)
+### Get Followers (GET)
 
-Retrieves a list of posts for the given user UUID
+Retrieves a list of followers for the given user UUID
 
-**Endpoint:** /author/{uuid}/posts
+**Endpoint:** /author/followers/{username}
 
 **Required Headers:**
 
@@ -11,17 +11,11 @@ Retrieves a list of posts for the given user UUID
 Response Body (JSON)
 ```javascript
 {
- [
-  {"user":
-   {"username": "username",
-    "first_name": "firstname",
-    "last_name": "lastname"
-   },
-  "id": 1,
-  "text": "post text",
-  "date": "2015-03-01",
-  "image": null}
- ]
+    followee:"username"
+    followers: [
+        "follower_username",
+        ...
+    ]
 }
 ```
 
