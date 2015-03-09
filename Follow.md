@@ -51,4 +51,34 @@ Response Body (JSON)
 }
 ```
 
+HTTP Response Codes: (201, 400, 401)  
+
+### Unfollow an author (DELETE)
+
+Remove the currently authenticated user to the list of followers of a user.
+
+**Endpoint:** /author/followers/{username}
+
+**Required Headers:**
+
+* Authentication: Token token
+* Content-Type: application/json
+
+**Fields:**
+
+* The follower field is mandatory.
+
+Request Body (JSON)
+```javascript
+{
+ "follower":"username",
+}
+```
+
+Response Body (JSON)
+```javascript
+{
+}
+```
+
 HTTP Response Codes: (201, 400, 401)
