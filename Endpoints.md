@@ -12,8 +12,8 @@
 
 * POST /author/post
 * GET /author/{username}/posts
-* GET /author/{username}/posts/{postid}/comments  
-* POST /author/{username}/posts/{postid}/comments  
+* GET /author/posts/{postid}/comments  
+* POST /author/posts/{postid}/comments  
 
 # Relationship
 
