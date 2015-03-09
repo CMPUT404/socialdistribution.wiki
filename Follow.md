@@ -1,6 +1,6 @@
 ### Get Followers (GET)
 
-Retrieves a list of followers for the given user UUID
+Retrieves a list of followers for the given username
 
 **Endpoint:** /author/followers/{username}
 
