@@ -81,4 +81,28 @@ Response Body (JSON)
 }
 ```
 
-HTTP Response Codes: (201, 400, 401)
+HTTP Response Codes: (201, 400, 401)  
+
+### Get Friends (GET)
+
+Retrieves a list of friends for the given username
+
+**Endpoint:** /author/friends/{username}
+
+**Required Headers:**
+
+* Content-Type: application/json
+
+Response Body (JSON)
+```javascript
+{
+    friend:"username"
+    friendors: [
+        "friend_username",
+        ...
+    ]
+}
+```
+
+HTTP Response Codes: (200, 400, 401)
+
