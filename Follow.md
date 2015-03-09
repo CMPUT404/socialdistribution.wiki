@@ -21,11 +21,11 @@ Response Body (JSON)
 
 HTTP Response Codes: (200, 400, 401)
 
-### Create Post (POST)
+### Follow an author (POST)
 
-Create a post for the currently authenticated user.
+Add the currently authenticated user to the list of followers of a user.
 
-**Endpoint:** /author/post
+**Endpoint:** /author/followers/{username}
 
 **Required Headers:**
 
@@ -34,29 +34,20 @@ Create a post for the currently authenticated user.
 
 **Fields:**
 
-* The text field is mandatory.
-* public and fof are optional and default to false
-* user, id and date are ready_only and will be accepted but not used.
+* The follower field is mandatory.
 
 Request Body (JSON)
 ```javascript
 {
- "text":"post message",
- "public":true,
- "fof":false
+ "follower":"username",
 }
 ```
 
 Response Body (JSON)
 ```javascript
 {
-"user":{"username":"bsmith","first_name":"bill","last_name":"smith"},
-"id":2,
-"text":"Hello World",
-"public":false,
-"fof":false,
-"date":"2015-03-07",
-"image":null
+"follower": "username",
+"followee": "username"
 }
 ```
 
