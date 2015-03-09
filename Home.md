@@ -11,6 +11,7 @@ API:
 * [[Login/logout]]
 * [[Posts]]
 * [[Relationships]]
+* [[Follow]]  
 
 Topics:
 
