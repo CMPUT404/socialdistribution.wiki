@@ -12,6 +12,7 @@ Adds a comment to a users post.
 **Fields:**  
 
 * The text field is mandatory.  
+
 Request Body (JSON)  
 ```javascript
 {
