@@ -14,12 +14,7 @@ Response Body (JSON)
  ]
 }
 ```
-Errors:
-```javascript
-{
- User not found
-}
-```
+
 HTTP Response Codes: (200, 400)
 
 ### Author Friend Requests (GET)
@@ -38,12 +33,7 @@ Response Body (JSON)
  ]
 }
 ```
-Errors:
-```javascript
-{
- User not found
-}
-```
+
 HTTP Response Codes: (200, 400)
 
 ### Author Followers (GET)
@@ -62,10 +52,5 @@ Response Body (JSON)
  ]
 }
 ```
-Errors:
-```javascript
-{
- User not found
-}
-```
+
 HTTP Response Codes: (200, 400)
