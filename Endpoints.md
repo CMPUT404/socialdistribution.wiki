@@ -1,24 +1,33 @@
 # Authentication and Registration
 
-* POST /author/registration/
-* POST /author/login/
-* POST /author/logout/
+| Call | Endpoint | Purpose |
+|------|---|---|
+| POST | /author/registration   |  Register an author |
+| GET | /author/login | Login an author (basic auth) |
+| POST | /author/logout | Logout an author (token auth) |
 
 # Author
 
-* GET /author/{username}
-* GET-POST /author/profile
+| Call | Endpoint | Purpose |
+|------|---|---|
+| GET | /author/:username | Get details for a specific author |
+| GET/POST | /author/profile | Get or change the details for the authenticated author |
 
 # Post and Comment
 
-* GET /author/timeline
-* POST /author/post
-* GET /author/{username}/posts
-* GET /author/posts/{postid}/comments  
-* POST /author/posts/{postid}/comments  
+| Call | Endpoint | Purpose |
+|------|---|---|
+| GET | /author/timeline | Return post/comments for author, friends, FOAF |
+| POST | /author/post | Create a post as the authenticted author |
+| GET | /author/:username/posts | Get posts for the passed in username |
+| GET | /author/posts/:postid/comments | Get comments with postid |
+| POST | /author/posts/:postid/comments | Create a comment at postid |
 
 # Relationship
 
-* GET /author/friends/{username}
-* GET /author/followers/{username}
-* POST /author/followers/{username}
+| Call | Endpoint | Purpose |
+|------|---|---|
+| GET | /author/friends/:username | Get all friends for username |
+| GET | /author/followers/:username | Get all followers for username |
+| POST | /author/followers/:username | Create a follower for username |
+
