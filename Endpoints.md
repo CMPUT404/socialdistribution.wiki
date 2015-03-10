@@ -7,9 +7,11 @@
 # Author
 
 * GET /author/{username}
+* GET-POST /author/profile
 
 # Post and Comment
 
+* GET /author/timeline
 * POST /author/post
 * GET /author/{username}/posts
 * GET /author/posts/{postid}/comments  
