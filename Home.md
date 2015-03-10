@@ -10,6 +10,7 @@ API:
 * [[Registration]]
 * [[Login/logout]]
 * [[Posts]]
+* [[Timeline]]
 * [[Relationships]]
 * [[Follow]]  
 * [[Comments]]
