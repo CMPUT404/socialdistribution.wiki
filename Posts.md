@@ -12,7 +12,7 @@ Response Body (JSON)
 ```javascript
 {
  "posts":[
-    "acl": {"permissions":300, "shared_users":[]},
+    { "acl": {"permissions":300, "shared_users":[]},
     "author":{
       "displayname": "username",
       "id":939292394929,
@@ -24,7 +24,8 @@ Response Body (JSON)
     "date": "2015-03-01",
     "image": null
     "text":"post text",
-    "comments":[] }
+    "comments":[] },
+    ...
  ]
 }
 ```
