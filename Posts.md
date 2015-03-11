@@ -58,13 +58,19 @@ Request Body (JSON)
 Response Body (JSON)
 ```javascript
 {
-"user":{"username":"bsmith","first_name":"bill","last_name":"smith"},
-"id":2,
-"text":"Hello World",
-"public":false,
-"fof":false,
-"date":"2015-03-07",
-"image":null
+    "acl": {"permissions":300, "shared_users":[]},
+    "author":{
+      "displayname": "username",
+      "id":939292394929,
+      "host":http://example.org,
+      "url":http://example.com/author/1
+     },
+    "id": 1,
+    "text": "post text",
+    "date": "2015-03-01",
+    "image": null
+    "text":"post text",
+    "comments":[]
 }
 ```
 
