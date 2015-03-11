@@ -23,14 +23,17 @@ Request Body (JSON)
 Response Body (JSON)
 ```javascript
 {
-   "id":"commentid",
-   "text": "comment text",
-   "date": 1425943615,
-   "user":{
-       "username":"User_A",
-       "first_name":"firstname",
-       "last_name":"lastname"
-   }
+    "acl": {"permissions":300, "shared_users":[]},
+    "author":{
+      "displayname": "username",
+      "id":939292394929,
+      "host":http://example.org,
+      "url":http://example.com/author/1
+     },
+    "id": 1,
+    "text": "post text",
+    "date": "2015-03-01",
+    "text":"post text",
 }
 ```
 
