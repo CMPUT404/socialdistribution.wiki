@@ -12,15 +12,18 @@ Response Body (JSON)
 ```javascript
 {
  "posts":[
-    {"user":
-     {"username": "username",
-      "first_name": "firstname",
-      "last_name": "lastname"
+    "acl": {"permissions":300, "shared_users":[]},
+    "author":{
+      "displayname": "username",
+      "host":http://example.org,
+      "url":http://example.com/author/1
      },
     "id": 1,
     "text": "post text",
     "date": "2015-03-01",
-    "image": null}
+    "image": null
+    "text":"post text",
+    "comments":[] }
  ]
 }
 ```
