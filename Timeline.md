@@ -11,20 +11,22 @@ Retrieves a list of posts/comments of the author, friends and FOAF, for the auth
 Response Body (JSON)
 ```javascript
 {
-posts: [{
-    id:1
-    text:Awesome post,
-    date:1425945600,
-    image:null,
-    user:{username:bob,
-      email:bob@example.org,
-      first_name:bob,
-      last_name:smith }
-    comments: [],
-    acl: {permissions:200, shared_users: []}
-    },
+ "posts":[
+    { "acl": {"permissions":300, "shared_users":[]},
+    "author":{
+      "displayname": "username",
+      "id":939292394929,
+      "host":http://example.org,
+      "url":http://example.com/author/1
+     },
+    "id": 1,
+    "text": "post text",
+    "date": "2015-03-01",
+    "image": null
+    "text":"post text",
+    "comments":[] },
     ...
-  ]
+ ]
 }
 ```
 
