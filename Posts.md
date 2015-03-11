@@ -41,15 +41,13 @@ Create a post for the currently authenticated user.
 **Fields:**
 
 * The text field is mandatory.
-* public and fof are optional and default to false
 * user, id and date are ready_only and will be accepted but not used.
 
 Request Body (JSON)
 ```javascript
 {
  "text":"post message",
- "public":true,
- "fof":false
+ "acl:{permissions:200, shared_users:[]}
 }
 ```
 
