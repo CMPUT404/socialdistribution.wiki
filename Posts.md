@@ -15,6 +15,7 @@ Response Body (JSON)
     "acl": {"permissions":300, "shared_users":[]},
     "author":{
       "displayname": "username",
+      "id":939292394929,
       "host":http://example.org,
       "url":http://example.com/author/1
      },
