@@ -16,7 +16,8 @@ Adds a comment to a users post.
 Request Body (JSON)  
 ```javascript
 {
-    "text":"comment text"
+    "text":"comment text",
+    "acl": {"permissions":300, "shared_users":[]},
 }
 ```
 Response Body (JSON)
