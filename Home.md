@@ -1,5 +1,13 @@
 Welcome to the socialdistribution wiki!
 
+Mockups:
+
+* [[Images]]
+
+Testing:
+
+* [[Testing Overview]]
+
 Django:
 
 * [[Managing Django]]
