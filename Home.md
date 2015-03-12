@@ -1,21 +1,22 @@
-Welcome to the socialdistribution wiki!
+# Welcome to the socialdistribution wiki!
 
-Mockups:
+### Mockups:
 
 * [[Images]]
 
-Testing:
+### Testing:
 
 * [[Testing Overview]]
 
-Django:
+### Django:
 
 * [[Managing Django]]
 
-API:
+### API:
+
+**Endpoints overview** - [[Endpoints]]
 
 * [[ACL]]
-* [[Endpoints]]
 * [[Registration]]
 * [[Login/logout]]
 * [[Posts]]
@@ -24,6 +25,6 @@ API:
 * [[Follow]]  
 * [[Comments]]
 
-Topics:
+### Topics:
 
 [[Questions]]
