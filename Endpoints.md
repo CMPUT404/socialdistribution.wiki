@@ -22,6 +22,7 @@
 | GET | /author/:uuid/posts | Get posts for the passed in username | [[Posts]] |
 | GET | /author/posts/:postid/comments | Get comments with postid | [[Comments]] |
 | POST | /author/posts/:postid/comments | Create a comment at postid | [[Comments]] |
+| DELETE | /author/posts/:postid/comments | Delete a comment at postid | [[Comments]] |
 
 # Relationship
 
