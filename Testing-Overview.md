@@ -12,4 +12,4 @@
 
 | File | Coverage |
 |------|---|
-| timeline/tests.py | CRUD for posts/comments. Permissions to access posts, comments for friends and FoAF |
+| [timeline/tests.py](https://github.com/CMPUT404/socialdistribution/blob/master/timeline/tests.py) | CRUD for posts/comments. Permissions to access posts, comments for friends and FoAF |
