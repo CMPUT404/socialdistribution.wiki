@@ -10,8 +10,8 @@
 
 | Call | Endpoint | Purpose | Wiki |
 |------|---|---|---|
-| GET | /author/:uuid | Get details for a specific author | |
-| GET/POST | /author/profile | Get or change the details for the authenticated author | |
+| GET | /author/:uuid | Get details for a specific author | [[Profiles]] |
+| GET/POST | /author/profile | Get or change the details for the authenticated author | [[Profiles]] |
 
 # Post and Comment
 
