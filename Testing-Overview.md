@@ -6,7 +6,7 @@
 |------|---|
 | author/tests.py | Basic database tests for Author models |
 | author/testsapi.py | Retrieve author details, CRUD for followers, friends and friend requests |
-| author/testauthentication.py | Registration, Login and Logout |
+| author/testsauthentication.py | Registration, Login and Logout |
 
 ### Timeline
 
