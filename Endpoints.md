@@ -16,7 +16,7 @@
 # Post and Comment
 
 | Call | Endpoint | Purpose | Wiki |
-|------|---|---|
+|------|---|---|---|
 | GET | /author/timeline | Return post/comments for author, friends, FOAF | [[Timeline]] |
 | POST | /author/post | Create a post as the authenticted author | [[Posts]] |
 | GET | /author/:uuid/posts | Get posts for the passed in username | [[Posts]] |
@@ -26,7 +26,7 @@
 # Relationship
 
 | Call | Endpoint | Purpose | Wiki |
-|------|---|---|
+|------|---|---|---|
 | GET | /author/friends/:username | Get all friends for username | [[Follow]] |
 | GET | /author/followers/:username | Get all followers for username | [[Follow]] |
 | POST | /author/followers/:username | Create a follower for username | [[Relationships]] |
