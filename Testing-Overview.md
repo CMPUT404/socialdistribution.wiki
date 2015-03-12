@@ -5,8 +5,8 @@
 | File | Coverage |
 |------|---|
 | [author/test.py](https://github.com/CMPUT404/socialdistribution/blob/master/author/tests.py) | Basic database tests for Author models |
-| author/testsapi.py | Retrieve author details, CRUD for followers, friends and friend requests |
-| author/testsauthentication.py | Registration, Login and Logout |
+| [author/testsapi.py](https://github.com/CMPUT404/socialdistribution/blob/master/author/testsapi.py) | Retrieve author details, CRUD for followers, friends and friend requests |
+| [author/testsauthentication.py](https://github.com/CMPUT404/socialdistribution/blob/master/author/testsauthentication.py) | Registration, Login and Logout |
 
 ### Timeline
 
