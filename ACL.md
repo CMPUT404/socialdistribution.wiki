@@ -10,8 +10,6 @@ Example ACL Object
 What it looks like in a Request Body when submitted with a Post
 ```javascript
 { "text":TEXT, 
-  "id":4, 
-  "date":"2015-01-01",
   "acl":
   {
     'permissions':500, 'shared_users':["user_a", "user_b", "user_c"]
