@@ -26,7 +26,7 @@ HTTP Response Codes: (200, 400, 401)
 
 ### Get Author Details (GET)
 
-Gets authors details. The same response as above, but for public profiles, and doesn't require authentication.
+Gets authors details. The same response as above, but for public profiles.
 
 **Endpoint:** /author/:uuid
 
