@@ -16,7 +16,7 @@ Response Body (JSON)
   first_name:bob,
   last_name:smith,
   github_username:programmer_bob,
-  bio:Bob's awesome bio,
+  bio:Bobs awesome bio,
   host:http:127.0.0.1:8000,
   url:http:127.0.0.1:8000/author/1
 }
