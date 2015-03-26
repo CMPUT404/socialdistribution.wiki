@@ -12,21 +12,21 @@ Response Body (JSON)
 ```javascript
 {
  "posts":[
-    { "acl": {"permissions":300, "shared_users":[]},
     "author":{
         "displayname": "username",
-        "id":939292394929,
-        "host":http://example.org,
-        "url":http://example.com/author/1
+        "id": "939292394929",
+        "host": "http://example.org",
+        "url": "http://example.com/author/1"
     },
-    "id": 1,
+    "visibility": "PUBLIC",
+    "id": "1a7dsah88d7asndsa",
     "text": "post text",
     "date": "2015-03-01",
     "image": null
     "text":"post text",
     "comments":[] },
     ...
- ]
+    ]
 }
 ```
 
