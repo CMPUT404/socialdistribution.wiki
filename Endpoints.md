@@ -17,12 +17,11 @@
 
 | Call | Endpoint | Purpose | Wiki |
 |------|---|---|---|
-| GET | /author/timeline | Return post/comments for author, friends, FOAF | [[Timeline]] |
-| POST | /author/post | Create a post as the authenticted author | [[Posts]] |
-| GET | /author/:uuid/posts | Get posts for the passed in username | [[Posts]] |
-| GET | /author/posts/:postid/comments | Get comments with postid | [[Comments]] |
-| POST | /author/posts/:postid/comments | Create a comment at postid | [[Comments]] |
-| DELETE | /author/posts/:postid/comments | Delete a comment at postid | [[Comments]] |
+| GET | /author/posts | Return post/comments for author, friends, FOAF | [[Timeline]] |
+| GET | /author/:id/posts | Get posts for the passed in username | [[Posts]] |
+| GET | /author/:id/posts/:postid/comments | Get comments with postid | [[Comments]] |
+| POST | /author/:id/posts/:postid/comments | Create a comment at postid | [[Comments]] |
+| DELETE | /author/:id/posts/:postid/comments | Delete a comment at postid | [[Comments]] |
 
 # Relationship
 
