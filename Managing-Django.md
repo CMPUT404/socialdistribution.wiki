@@ -24,8 +24,7 @@
 
 ### Running Tests
 
-* The testing framework will run all test files that are prefaced with test. eg: `testapi.py`
-* Tests can be run through `./manage.py tests`
+* Tests can be run through `./manage.py tests` and will run through all of the tests in the `api/tests/` folder.
 
 ### Admin interface
 
