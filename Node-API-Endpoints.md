@@ -13,7 +13,7 @@ This is a list of all API endpoints that can be reached via Basic Auth and Node-
 | Call | Endpoint | Purpose | Wiki |
 |------|---|---|---|
 | GET | /posts | Returns "PUBLIC" and/or "SERVERONLY" posts depending on authentication | [[Posts]] |
-| GET | /author/:id/posts | Get posts for the passed in username | [[Posts]] |
+| GET | /author/:id/posts | Get posts for the passed in author id | [[Posts]] |
 
 ## Friends and Following
 
