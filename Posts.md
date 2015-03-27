@@ -1,14 +1,13 @@
 ### Get Posts (GET)
 
-Retrieves a list of posts for the given author with `uuid`
+Retrieves a list of posts made by the author with `id`
 
 **Endpoint:** /author/:id/posts
 
 **Required Headers:**
 
-Authentication: Token token or
-Authentication: Basic creds
-
+* Authentication: Token token or
+* Authentication: Basic creds
 * Content-Type: application/json
 
 Response Body (JSON)
