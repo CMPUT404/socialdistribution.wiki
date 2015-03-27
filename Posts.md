@@ -2,7 +2,7 @@
 
 Retrieves a list of posts made by the author with `id`
 
-**Endpoint:** /author/:id/posts
+**Endpoint:** /author/:guid/posts
 
 **Required Headers:**
 
