@@ -6,13 +6,19 @@
 
 * Content-Type: application/json
 
-Request Body (JSON)
+Request Body Required (JSON)
 
 ```javascript
 {
  "username":"bsmith",
- "email":"bsmith@example.org",
  "password":"password",
+}
+```
+
+Request Body Option (JSON)
+```javascript
+{
+ "email":"bsmith@example.org",
  "first_name":"bill",
  "last_name":"smith",
  "github_username":"awesomecoder",
