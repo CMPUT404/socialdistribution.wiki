@@ -13,21 +13,22 @@ Response Body (JSON)
 {
  "posts":[
     {
-    "author":{
-      "displayname": "username",
-      "id":939292394929,
-      "host":http://example.org,
-      "url":http://example.com/author/1
-     },
-    "id": 1,
-    "text": "post text",
-    "date": "2015-03-01",
-    "image": null
-    "text":"post text",
-    "visibility": "FOAF",
-    "comments":[] },
+      "author":{
+        "displayname": "username",
+        "id":939292394929,
+        "host":http://example.org,
+        "url":http://example.com/author/1
+      },
+      "id": 1,
+      "text": "post text",
+      "date": "2015-03-01",
+      "image": null
+      "text":"post text",
+      "visibility": "FOAF",
+      "comments":[]
+    },
     ...
- ]
+  ]
 }
 ```
 
@@ -67,7 +68,7 @@ Response Body (JSON)
       "id":939292394929,
       "host":http://example.org,
       "url":http://example.com/author/1
-     },
+    },
     "id": 1,
     "text": "post text",
     "date": "2015-03-01",
