@@ -67,15 +67,15 @@ Response Body (JSON)
     "visibility": "PUBLIC",
     "author":{
       "displayname": "username",
-      "guid":939292394929,
-      "host":http://example.org,
-      "url":http://example.com/author/1
+      "id": "939zxncic9",
+      "host": "http://example.org",
+      "url": "http://example.com/author/939zxncic9"
     },
-    "id": 1,
+    "guid": "wqe2dfwc23wfsf1",
     "text": "post text",
-    "date": "2015-03-01",
+    "pubDate": "2015-03-01",
     "image": null
-    "text":"post text",
+    "text": "post text",
     "comments":[]
 }
 ```
