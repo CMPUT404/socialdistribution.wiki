@@ -55,7 +55,7 @@ Response Body (JSON)
 
 HTTP Response Codes: (200, 400)
 
-### Bulk Check Friendships
+### Bulk Check Friendships (GET)
 
 **Endpoint:** /friends/:author_id
 
