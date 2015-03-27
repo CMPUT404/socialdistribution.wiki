@@ -17,6 +17,7 @@
 
 | Call | Endpoint | Purpose | Wiki |
 |------|---|---|---|
+| GET | /posts | Returns "PUBLIC" and/or "SERVERONLY" posts depending on authentication | [[Posts]] |
 | GET | /author/posts | Return post/comments for author, friends, FOAF | [[Timeline]] |
 | GET | /author/:id/posts | Get posts for the passed in username | [[Posts]] |
 | GET | /author/:id/posts/:postid/comments | Get comments with postid | [[Comments]] |
