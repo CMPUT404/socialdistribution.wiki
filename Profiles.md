@@ -10,15 +10,14 @@ Retrieves currently authenticated profile
 Response Body (JSON)
 ```javascript
 {
-  id:1,
-  displayname:bobsmith,
-  email:bob@example.org,
-  first_name:bob,
-  last_name:smith,
-  github_username:programmer_bob,
-  bio:Bobs awesome bio,
-  host:http:127.0.0.1:8000,
-  url:http:127.0.0.1:8000/author/1
+  "id": "343241fsd43fsds",
+  "displayname": "bobsmith",
+  "first_name": "bob",
+  "last_name:"smith",
+  "github_username": "programmer_bob",
+  "bio": "Bobs awesome bio",
+  "host": "http:127.0.0.1:8000",
+  "url": "http:127.0.0.1:8000/author/343241fsd43fsds"
 }
 ```
 
