@@ -10,6 +10,18 @@ Response Body (JSON)
 ```javascript
 {
  "token":"797f027cbbbcdad30399e39f64e00d778b7d0b8e"
+ "author":{
+   "id":"d9d39447a89e4d438b353e6b240dfb22",
+   "displayname":"bob",
+   "email":"bob@example.org",
+   "first_name":"bob",
+   "last_name":"smith",
+   "github_username":"bsmith",
+   "bio":"Bob's bio",
+   "url":"http://examples.com/author/d9d39447a89e4d438b353e6b240dfb22",
+   "image":"",
+   "friends":[]
+   }
 }
 ```
 
