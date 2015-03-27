@@ -1,3 +1,5 @@
+This is a list of all API endpoints that can be reached via Basic Auth and Node-To-Node communication. All others are token based and are performed on behalf of a local node Author.
+
 # Authentication and Registration
 
 | Call | Endpoint | Purpose | Wiki |
