@@ -64,16 +64,21 @@ Response Body (JSON)
 Example request
 ```javascript
 
-{u'query': u'friends', 
- u'author': u'42041abfb35445358f1750760f816602', 
- u'authors': [u'aca32afd9d214489a9a22a9144f02de0', u'f08fe501d04a4c9195023de86426d04d', u'ab619e7aa51a49c3a3b46f3e53897c59']
+{"query": "friends",
+ "author": "42041abfb35445358f1750760f816602",
+ "authors": ["aca32afd9d214489a9a22a9144f02de0", 
+             "f08fe501d04a4c9195023de86426d04d",
+             "ab619e7aa51a49c3a3b46f3e53897c59"]
 }
 
 ```
+
 Example Response
-```
-{"query":"friends",
- "author":"42041abfb35445358f1750760f816602",
- "friends":["aca32afd9d214489a9a22a9144f02de0","f08fe501d04a4c9195023de86426d04d"]
+```javascript
+
+{"query": "friends",
+ "author": "42041abfb35445358f1750760f816602",
+ "friends": ["aca32afd9d214489a9a22a9144f02de0",
+            "f08fe501d04a4c9195023de86426d04d"]
 }
 ```
