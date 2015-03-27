@@ -41,3 +41,23 @@ Response Body (JSON)
  "friends":"YES"
 }
 ```
+
+### Friend Request (POST)
+
+**Endpoint:** /friendrequest
+
+```javascript
+{"query":"friendrequest",
+  "author":{
+    "id":"8d919f29c12e8f97bcbbd34cc908f19ab9496989",
+    "host":"http://127.0.0.1:5454/",
+    "displayname":"Greg"
+  },
+  "friend": {
+    "id":"9de17f29c12e8f97bcbbd34cc908f1baba40658e",
+    "host":"http://127.0.0.1:5454/",
+    "displayname":"Lara",
+    "url":"http://127.0.0.1:5454/author/9de17f29c12e8f97bcbbd34cc908f1baba40658e"
+  }
+}
+```
