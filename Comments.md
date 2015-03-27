@@ -2,7 +2,7 @@
 
 Adds a comment to a users post.  
 
-**Endpoint:** /author/posts/{postid}/comments
+**Endpoint:** /post/{postid}/comments
 
 **Required Headers:**
 
@@ -16,24 +16,21 @@ Adds a comment to a users post.
 Request Body (JSON)  
 ```javascript
 {
-    "text":"comment text",
-    "acl": {"permissions":300, "shared_users":[]},
+    "comment":"comment text"
 }
 ```
 Response Body (JSON)
 ```javascript
 {
-    "acl": {"permissions":300, "shared_users":[]},
     "author":{
       "displayname": "username",
       "id":939292394929,
       "host":http://example.org,
       "url":http://example.com/author/1
      },
-    "id": 1,
-    "text": "post text",
-    "date": "2015-03-01",
-    "text":"post text",
+    "guid": "af4ffeg3ghfty61",
+    "comment": "post text",
+    "pubDate": "2015-03-01",
 }
 ```
 
@@ -41,7 +38,7 @@ Response Body (JSON)
 
 Delete a comment by id.
 
-**Endpoint:** /author/posts/comments/{commentid}
+**Endpoint:** /post/{postid}/comments/{commentid}
 
 **Required Headers:**
 
@@ -50,36 +47,7 @@ Delete a comment by id.
 
 Response Body (JSON)
 ```javascript
-{
-}
+{}
 ```
 
-HTTP Response Codes: (204, 400, 401)  
-
-### Get Comments to a Post (GET)  
-
-Get a comment to a users post.  
-
-**Endpoint:** /author/posts/{postid}/comments
-
-**Required Headers:**
-
-* Authentication: Token token  
-* Content-Type: application/json
-
-Response Body (JSON)
-```javascript
-{
-    "acl": {"permissions":300, "shared_users":[]},
-    "author":{
-      "displayname": "username",
-      "id":939292394929,
-      "host":http://example.org,
-      "url":http://example.com/author/1
-     },
-    "id": 1,
-    "text": "post text",
-    "date": "2015-03-01",
-    "text":"post text",
-}
-```
+HTTP Response Codes: (204, 400, 401)
