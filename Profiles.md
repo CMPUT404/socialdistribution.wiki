@@ -25,13 +25,14 @@ HTTP Response Codes: (200, 400, 401)
 
 ### Get Author Details (GET)
 
-Gets authors details. The same response as above, but for public profiles.
+Gets authors details. The same response as above, but for public profiles. Will also include `"posts":[]` which may or may not contain posts based on your authentication and permissions.
 
 **Endpoint:** /author/:uuid
 
 **Required Headers:**
 
-* Authorization: Token {token}
+* Authorization: Token {token} or
+* Authorization: Basic
 
 
 
