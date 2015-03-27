@@ -1,11 +1,12 @@
 ### Get Profile (GET)
 
-Retrieves currently authenticated profile
+Gets specified author details. Will also include `"posts":[]` which may or may not contain their posts based on your authentication and permissions.
 
-**Endpoint:** /author/profile
+**Endpoint:** /author/:id
 **Required Headers:**
 
-* Authorization: Token {token}
+* Authorization: Token {token} or
+* Authorization: Basic {creds}
 
 Response Body (JSON)
 ```javascript
@@ -17,22 +18,12 @@ Response Body (JSON)
   "github_username": "programmer_bob",
   "bio": "Bobs awesome bio",
   "host": "http:127.0.0.1:8000",
-  "url": "http:127.0.0.1:8000/author/343241fsd43fsds"
+  "url": "http:127.0.0.1:8000/author/343241fsd43fsds",
+  "posts": []
 }
 ```
 
 HTTP Response Codes: (200, 400, 401)
-
-### Get Author Details (GET)
-
-Gets authors details. The same response as above, but for public profiles. Will also include `"posts":[]` which may or may not contain posts based on your authentication and permissions.
-
-**Endpoint:** /author/:uuid
-
-**Required Headers:**
-
-* Authorization: Token {token} or
-* Authorization: Basic
 
 
 
