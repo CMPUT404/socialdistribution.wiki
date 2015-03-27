@@ -11,7 +11,6 @@ Below are the various routes in our API. See above for a specific list of routes
 * [[Posts]]
 * [[Timeline]]
 * [[Relationships]]
-* [[Follow]]  
 * [[Comments]]
 * [[Profiles]]
 
