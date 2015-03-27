@@ -21,7 +21,7 @@ Response Body (JSON)
         "host": "http://example.org",
         "url": "http://example.com/author/md9vdionuads"
       },
-      "id": "dsf324g21",
+      "guid": "dsf324g21",
       "text": "post text",
       "pubDate": "2015-03-01",
       "image": null
@@ -67,7 +67,7 @@ Response Body (JSON)
     "visibility": "PUBLIC",
     "author":{
       "displayname": "username",
-      "id":939292394929,
+      "guid":939292394929,
       "host":http://example.org,
       "url":http://example.com/author/1
     },
