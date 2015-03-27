@@ -1,6 +1,6 @@
 ### Get Posts (GET)
 
-Retrieves a list of posts for the given user UUID
+Retrieves a list of posts for the given author with `uuid`
 
 **Endpoint:** /author/{uuid}/posts
 
@@ -12,7 +12,7 @@ Response Body (JSON)
 ```javascript
 {
  "posts":[
-    { "acl": {"permissions":300, "shared_users":[]},
+    {
     "author":{
       "displayname": "username",
       "id":939292394929,
@@ -24,6 +24,7 @@ Response Body (JSON)
     "date": "2015-03-01",
     "image": null
     "text":"post text",
+    "visibility": "FOAF",
     "comments":[] },
     ...
  ]
@@ -36,7 +37,7 @@ HTTP Response Codes: (200, 400, 401)
 
 Create a post for the currently authenticated user.
 
-**Endpoint:** /author/post
+**Endpoint:** /post
 
 **Required Headers:**
 
@@ -51,15 +52,16 @@ Create a post for the currently authenticated user.
 Request Body (JSON)
 ```javascript
 {
- "text":"post message",
- "acl:{permissions:200, shared_users:[]}
+    "title": "Cool Title!",
+    "text": "post message",
+    "visibility": "PUBLIC"
 }
 ```
 
 Response Body (JSON)
 ```javascript
 {
-    "acl": {"permissions":300, "shared_users":[]},
+    "visibility": "PUBLIC",
     "author":{
       "displayname": "username",
       "id":939292394929,
