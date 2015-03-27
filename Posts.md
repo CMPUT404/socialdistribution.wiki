@@ -2,9 +2,12 @@
 
 Retrieves a list of posts for the given author with `uuid`
 
-**Endpoint:** /author/{uuid}/posts
+**Endpoint:** /author/:id/posts
 
 **Required Headers:**
+
+Authentication: Token token or
+Authentication: Basic creds
 
 * Content-Type: application/json
 
@@ -15,13 +18,13 @@ Response Body (JSON)
     {
       "author":{
         "displayname": "username",
-        "id":939292394929,
-        "host":http://example.org,
-        "url":http://example.com/author/1
+        "id": "md9vdionuads",
+        "host": "http://example.org",
+        "url": "http://example.com/author/md9vdionuads"
       },
-      "id": 1,
+      "id": "dsf324g21",
       "text": "post text",
-      "date": "2015-03-01",
+      "pubDate": "2015-03-01",
       "image": null
       "text":"post text",
       "visibility": "FOAF",
