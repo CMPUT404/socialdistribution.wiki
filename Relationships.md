@@ -61,3 +61,22 @@ Response Body (JSON)
   }
 }
 ```
+
+### Follow Author (GET)
+
+**Endpoint:** /author/:author_id/follow/:follower_id
+
+Follows the specified follower_id and returns a list of who the author is following.
+
+Response Body
+```javascript
+{
+  "following":[
+    {"id":"5cd09f3b5a1240b08b2025aadd8367f3",
+     "host":"http://localhost:8000/",
+     "displayname":"follower_name",
+     "url":"http://localhost:8000/author/5cd09f3b5a1240b08b2025aadd8367f3"
+    }
+   ]
+}
+```
