@@ -15,7 +15,7 @@ Request Body Required (JSON)
 }
 ```
 
-Request Body Option (JSON)
+Request Body Optional (JSON)
 ```javascript
 {
  "email":"bsmith@example.org",
