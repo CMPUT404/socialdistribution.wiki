@@ -7,14 +7,6 @@
 
 ### Other
 
-[API Endpoints](https://github.com/CMPUT404/socialdistribution/wiki/Node-API-Endpoints)
-* [[Registration]]
-* [[Login/logout]]
-* [[Posts]]
-* [[Timeline]]
-* [[Relationships]]
-* [[Comments]]
-* [[Profiles]]
+[[API]]
 
-
-[Testing](https://github.com/CMPUT404/socialdistribution/wiki/Testing-Overview)
+[[Testing Overview]]
