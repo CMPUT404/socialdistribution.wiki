@@ -7,7 +7,6 @@ This is a list of all API endpoints that can be reached via Basic Auth and Node-
 | Call | Endpoint | Purpose | Wiki |
 |------|---|---|---|
 | GET | /author/:uuid | Get details for a specific author | [[Profiles]] |
-| GET/POST | /author/profile | Get or change the details for the authenticated author | [[Profiles]] |
 
 ## Post and Comment
 
