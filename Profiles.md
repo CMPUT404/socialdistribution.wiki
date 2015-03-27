@@ -15,7 +15,7 @@ Response Body (JSON)
   "id": "343241fsd43fsds",
   "displayname": "bobsmith",
   "first_name": "bob",
-  "last_name:"smith",
+  "last_name":"smith",
   "github_username": "programmer_bob",
   "bio": "Bobs awesome bio",
   "host": "http:127.0.0.1:8000",
