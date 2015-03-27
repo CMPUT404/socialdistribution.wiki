@@ -1,6 +1,6 @@
 # Welcome to the socialdistribution wiki!
 
-### API:
+### API Overview:
 
 **Node to Node API Overview** - [[Node-API-Endpoints]]
 
