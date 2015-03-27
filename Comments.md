@@ -2,7 +2,7 @@
 
 Adds a comment to a users post.  
 
-**Endpoint:** /post/{postid}/comments
+**Endpoint:** /post/:guid/comments
 
 **Required Headers:**
 
@@ -38,7 +38,7 @@ Response Body (JSON)
 
 Delete a comment by id.
 
-**Endpoint:** /post/{postid}/comments/{commentid}
+**Endpoint:** /post/:guid/comments/:comment_guid
 
 **Required Headers:**
 
