@@ -80,3 +80,15 @@ Response Body
    ]
 }
 ```
+
+### Get Following (GET)
+
+**Endpoint:** author/:author_id
+
+Response body is the same as the follow author call above.
+
+### Delete Following Relationship (DELETE)
+
+**Endpoint:** /author/:author_id/follow/:follower_id
+
+Deletes the follower_id from the list of authors that author_id is following. Then returns a list of who author_id is following, in the same format as the follow author call above.
