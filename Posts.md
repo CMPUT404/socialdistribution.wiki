@@ -2,7 +2,7 @@
 
 Retrieves a list of posts made by the author with `id`
 
-**Endpoint:** /author/:id/posts
+**Endpoint:** `GET /author/:id/posts`
 
 **Required Headers:**
 
@@ -40,7 +40,7 @@ HTTP Response Codes: (200, 400, 401)
 
 Create a post for the currently authenticated user. Only available on our local node Token auth system.
 
-**Endpoint:** /post
+**Endpoint:** `POST /post`
 
 **Required Headers:**
 
