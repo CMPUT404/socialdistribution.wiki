@@ -38,7 +38,7 @@ HTTP Response Codes: (200, 400, 401)
 
 ### Create Post (POST)
 
-Create a post for the currently authenticated user.
+Create a post for the currently authenticated user. Only available on our local node Token auth system.
 
 **Endpoint:** /post
 
