@@ -53,3 +53,6 @@ The Response Body is (JSON) but will be an empty object.
 ```
 
 HTTP Response Codes: (204, 400, 401)
+
+Notes:
+If you're interested in retrieving comments for a given post, use `GET /post/:guid` and simply parse out the `"comments":[]` portion of the response.
