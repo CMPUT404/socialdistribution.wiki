@@ -25,13 +25,13 @@ Response Body (JSON)
 {
     "author":{
       "displayname": "username",
-      "id":939292394929,
-      "host":http://example.org,
-      "url":http://example.com/author/1
+      "id": "93sdf43fm3",
+      "host": "http://example.org,
+      "url": "http://example.com/author/93sdf43fm3"
      },
     "guid": "af4ffeg3ghfty61",
     "comment": "post text",
-    "pubDate": "2015-03-01",
+    "pubDate": "2015-03-01"
 }
 ```
 
