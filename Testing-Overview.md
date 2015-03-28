@@ -7,6 +7,7 @@ git clone https://github.com/CMPUT404/socialdistribution.git team5
 cd team5
 ./manage migrate
 ./nodes.py
+./manage test [optionally: api.tests.SPECIFIC_TEST_FILE]
 ```
 
 ### Author
