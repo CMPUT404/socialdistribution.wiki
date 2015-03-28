@@ -22,5 +22,5 @@ This is a list of all API endpoints that can be reached via Basic Auth and Node-
 | GET | /friends/:author_id/:friend_id | Check if author and id are friends | [[Relationships]] |
 | GET | /friends/:author_id | Get all friends of the specified author | [[Relationships]] |
 | POST | /friendrequest | Request friendship with an author | [[Relationships]]
-| DELETE | /friendrequest | Unfriend the specified author | [[Relationships]] |
+
 
