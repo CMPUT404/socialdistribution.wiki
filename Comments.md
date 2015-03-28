@@ -6,6 +6,7 @@ Adds a comment to a users post.
 
 **Required Headers:**
 
+* Authentication: Basic creds or 
 * Authentication: Token token  
 * Content-Type: application/json
 
@@ -42,10 +43,11 @@ Delete a comment by id.
 
 **Required Headers:**
 
+* Authentication: Basic creds or
 * Authentication: Token token
 * Content-Type: application/json
 
-Response Body (JSON)
+The Response Body is (JSON) but will be an empty object.
 ```javascript
 {}
 ```
