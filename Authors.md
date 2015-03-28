@@ -12,15 +12,24 @@ _Note_: For convenience this call will also bundle in a list of `"posts":[]` tha
 Response Body (JSON)
 ```javascript
 {
-  "id": "343241fsd43fsds",
-  "displayname": "bobsmith",
-  "first_name": "bob",
-  "last_name":"smith",
-  "github_username": "programmer_bob",
-  "bio": "Bobs awesome bio",
-  "host": "http:127.0.0.1:8000",
-  "url": "http:127.0.0.1:8000/author/343241fsd43fsds",
-  "posts": []
+  "id":"9de17f29c12e8f97bcbbd34cc908f1baba40658e",
+  "host":"http://127.0.0.1:5454/",
+  "displayname":"Lara",
+  "url":"http://127.0.0.1:5454/author/9de17f29c12e8f97bcbbd34cc908f1baba40658e",
+  "friends": [
+    {
+      "id":"8d919f29c12e8f97bcbbd34cc908f19ab9496989",
+      "host":"http://127.0.0.1:5454/",
+      "displayname":"Greg",
+      "url": "http://127.0.0.1:5454/author/8d919f29c12e8f97bcbbd34cc908f19ab9496989"
+    }
+  ],
+  # Might be blank
+  "github_username": "lara",
+  "first_name": "Lara",
+  "last_name": "Smith",
+  "email": "lara@lara.com",
+  "bio": "Hi, I'm Lara"
 }
 ```
 
