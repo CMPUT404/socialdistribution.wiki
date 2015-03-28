@@ -7,9 +7,9 @@
 Our REST API is reachable at: `http://socshizzle-api.herokuapp.com:80/`. <br/>
 For your convenience we've implemented a test set of credentials over Basic Auth for the Base64 encoded combination: `test:test`. If you're a connecting node, please contact us so we can provision you your own node credentials.
 
-** Public Node API ** - [[Node-API-Endpoints]]
+For a full list of reachable node api endpoints and their methods, go here: [[Node-API-Endpoints]]
 
-Below are the various routes in our API. See above for a specific list of routes that are accessible at a node level using Basic Authentication.
+Below is a more in-depth explanation of each call that can be processed by our API. Some of which are for our app only and will be designated as such if the only authorization header available on the call is `Token`.
 
 * [[Registration]]
 * [[Login/logout]]
