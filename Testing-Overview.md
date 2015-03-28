@@ -1,5 +1,14 @@
 # Test Files:
 
+In order to run our tests, you'll need to do the following:
+
+```bash
+git clone https://github.com/CMPUT404/socialdistribution.git team5
+cd team5
+./manage migrate
+./nodes.py
+```
+
 ### Author
 
 | File | Coverage |
