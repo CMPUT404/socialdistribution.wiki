@@ -1,6 +1,7 @@
 ### Get Author Details (GET)
 
 _Note_: For convenience this call will also bundle in a list of `"posts":[]` that are viewable to the authenticated caller based on permissions. For an example of what that might look like, see [[Posts]].
+
 **Endpoint:** `GET /author/:id`
 
 **Required Headers:**
