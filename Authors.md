@@ -2,7 +2,7 @@
 
 Gets specified author details. Will also include `"posts":[]` which may or may not contain their posts based on your authentication and permissions.
 
-**Endpoint:** /author/:id
+**Endpoint:** `GET /author/:id`
 
 **Required Headers:**
 
