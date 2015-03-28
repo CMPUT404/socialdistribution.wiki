@@ -2,7 +2,7 @@
 
 Adds a comment to a users post.  
 
-**Endpoint:** /post/:guid/comments
+**Endpoint:** `POST /post/:guid/comments`
 
 **Required Headers:**
 
@@ -39,13 +39,15 @@ Response Body (JSON)
 
 Delete a comment by id.
 
-**Endpoint:** /post/:guid/comments/:comment_guid
+**Endpoint:** `DELETE /post/:guid/comments/:comment_guid`
 
 **Required Headers:**
 
 * Authentication: Basic creds or
 * Authentication: Token token
 * Content-Type: application/json
+
+_Note_: This call will only succeed if an author is calling this on their own comment. Which means that this is only accessible via local node calls.
 
 The Response Body is (JSON) but will be an empty object.
 ```javascript
