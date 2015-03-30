@@ -10,6 +10,8 @@ Retrieves a list of posts made by the author with `id`
 * Authentication: Basic creds
 * Content-Type: application/json
 
+_Notes_: We don't ask for any additional related requesting author contexts like some groups since there is no requirement or standardization in the specification. As such, as a partnering node, we are entrusting that you will take responsibility in filtering content before displaying it to your user in accordance with the "visibility" as attached to each post object.
+
 Response Body (JSON)
 ```javascript
 {
@@ -34,7 +36,7 @@ Response Body (JSON)
 }
 ```
 
-HTTP Response Codes: (200, 400, 401)
+HTTP Response Codes: (200, 400, 401, 404)
 
 ### Create Post (POST)
 
