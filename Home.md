@@ -5,7 +5,7 @@
 ### API Overview:
 
 Our REST API is reachable at: `http://socshizzle-api.herokuapp.com:80/`. <br/>
-For your convenience we've implemented a test set of credentials over Basic Auth for the Base64 encoded combination: `test:test`. If you're a connecting node, please contact us so we can provision you your own node credentials.
+For your convenience we've implemented a test set of credentials over Basic Auth for the Base64 encoded combination: `test:test`. If you're a connecting node, please contact us so we can provision you your own node credentials. If you already have been given these, you will be base 64 encoding your "username:password" combination.
 
 _Local Testing_:
 We assume that if you have valid credentials, we will not need to validate your incoming host. However if you are running our server locally you will need to first run `./manage migrate` after cloning and then `./nodes.py` to populate the database with the test credential set.
