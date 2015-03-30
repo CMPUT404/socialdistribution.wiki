@@ -62,7 +62,7 @@ Response Body (JSON)
 }
 ```
 
-HTTP Response Codes: (200, 400, 401)
+HTTP Response Codes: (200, 400, 401, 404)
 
 
 
