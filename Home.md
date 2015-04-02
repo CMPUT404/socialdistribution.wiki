@@ -2,6 +2,8 @@
 
 [[Project Part 2]]
 
+[Foreign Node Integration Issues](https://github.com/CMPUT404/socialdistribution/issues/228)
+
 ### API Overview:
 
 Our REST API is reachable at: `http://socshizzle-api.herokuapp.com:80/`. <br/>
