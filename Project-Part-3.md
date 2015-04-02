@@ -8,8 +8,9 @@
 
 [Running Instance](http://socshizzle.divshot.io)
 
-### Other
+### AJAX
 
 [[API]]
 
+### Testing   
 [[Testing Overview]]
