@@ -81,12 +81,6 @@ Response Body
 }
 ```
 
-### Get Following (GET)
-
-**Endpoint:** author/:author_id
-
-Response body is the same as the follow author call above.
-
 ### Delete Following Relationship (DELETE)
 
 **Endpoint:** /author/:author_id/follow/:follower_id
