@@ -1,4 +1,4 @@
-### Integration
+#### Integration
 
 **Team 9**
 
@@ -8,9 +8,9 @@
 
 [Running Instance](http://socshizzle.divshot.io)
 
-### AJAX
+#### AJAX
 
 [[API]]
 
-### Testing   
+#### Testing   
 [[Testing Overview]]
