@@ -32,17 +32,22 @@
 | Team | Repo |
 | ---- | ---- |
 | Team 9 | [Team Repo](https://github.com/Tamarabyte/cmput410-project) |
-| Team x | [Team Repo] (https://github.com/CMPUT410W15/cmput410-project) |
+| Team 8 | [Team Repo] (https://github.com/CMPUT410W15/cmput410-project) |
 | Team 5 (us) | [Running Instance](http://socshizzle.divshot.io) |
 
 
 #### AJAX
-##### Overview
-[[API]]
-##### JSON Format  
-[[ Authors ]]  
-[[ Comments ]]
-[[ Posts ]]  
-[[ Profiles ]]  
-[[ Timeline ]]  
-[[ Relationships ]]
+| Section | Link |
+| ------- | ---- |
+| API Overview | [[API]] |
+| Author JSON | [[ Authors ]] |
+| Comment JSON | [[ Comments ]] |
+| Post JSON | [[ Posts ]]  |
+| Profile JSON | [[ Profiles ]] |
+| Timeline JSON | [[ Timeline ]] |  
+| Relationship JSON | [[ Relationships ]] |
+
+ 
+
+ 
+
