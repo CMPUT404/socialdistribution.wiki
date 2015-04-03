@@ -67,6 +67,6 @@
 #### External Resources Used  
 | Frameworks and Libraries | Link |
 | -------- | ---- |
-| Back End | https://github.com/CMPUT404/socialdistribution/blob/master/requirements.txt |
-| Front End | https://github.com/CMPUT404/socialdistribution/blob/master/package.json#L8-L17 |
+| Back End | [Resources](https://github.com/CMPUT404/socialdistribution/blob/master/requirements.txt) |
+| Front End | [Resources](https://github.com/CMPUT404/socialdistribution/blob/master/package.json#L8-L17) |
 
