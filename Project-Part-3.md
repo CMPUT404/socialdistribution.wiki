@@ -1,7 +1,7 @@
 #### Code Base  
 |Section | Link |
 | --------| ---- |
-| App | https://github.com/CMPUT404/socialdistribution |
+| Repo | https://github.com/CMPUT404/socialdistribution |
 | Backend | https://github.com/CMPUT404/socialdistribution/tree/master/api |
 | Frontend | https://github.com/CMPUT404/socialdistribution |  
 
