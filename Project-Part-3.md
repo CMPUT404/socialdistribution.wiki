@@ -35,7 +35,7 @@
 | Team 8 | [Team Repo] (https://github.com/CMPUT410W15/cmput410-project) |
 | Team 5 (us) | [Running Instance](http://socshizzle.divshot.io) |  
 
-** Integration Issues/Tickets  
+##### Integration Issues/Tickets  
 | Team | Issue |
 | ---- | ------ |
 | Team | [Issue]() |
