@@ -3,7 +3,7 @@
 | --------| ---- |
 | Repo | https://github.com/CMPUT404/socialdistribution |
 | Backend | https://github.com/CMPUT404/socialdistribution/tree/master/api |
-| Frontend | https://github.com/CMPUT404/socialdistribution |  
+| Frontend | https://github.com/CMPUT404/socialdistribution/tree/master/app |  
 
 
 #### Testing   
