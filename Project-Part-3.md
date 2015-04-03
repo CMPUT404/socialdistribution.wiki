@@ -50,7 +50,7 @@
 | Front End Posts AJAX Calls | [Posts AJAX](https://github.com/CMPUT404/socialdistribution/blob/master/app/scripts/stores/post.js)|
 | Front End Author AJAX Calls | [Author AJAX](https://github.com/CMPUT404/socialdistribution/blob/master/app/scripts/stores/author.js) | 
 
-#### Standards Adherence  
+#### [Standards Adherence](http://dl.acm.org/citation.cfm?doid=337180.337228)   
 | Section | Link |
 | ------- | ---- |
 | Author URL Patterns | [Author](https://github.com/CMPUT404/socialdistribution/blob/master/api/custom_urls/author.py)|
