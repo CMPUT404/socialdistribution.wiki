@@ -56,9 +56,9 @@
 | Author URL Patterns | [Author](https://github.com/CMPUT404/socialdistribution/blob/master/api/custom_urls/author.py)|
 | Content URL Patterns | [Content](https://github.com/CMPUT404/socialdistribution/blob/master/api/custom_urls/content.py) |
 | RESTFull API | [RESTFull API](https://github.com/CMPUT404/socialdistribution/tree/master/api) |
-| Front End Separation of Concerns|  [Front End](https://github.com/CMPUT404/socialdistribution)|
-| Front End Ajax Calls Author | [AJAX](https://github.com/CMPUT404/socialdistribution/blob/master/app/scripts/stores/author.js) |
-| Front End Ajax Calls Posts | [AJAX](https://github.com/CMPUT404/socialdistribution/blob/master/app/scripts/stores/post.js) |
+| Front End Separation of Concerns|  [Front End](https://github.com/CMPUT404/socialdistribution/tree/master/app)|
+| Front End Ajax Calls Author | [Author AJAX](https://github.com/CMPUT404/socialdistribution/blob/master/app/scripts/stores/author.js) |
+| Front End Ajax Calls Posts | [Posts AJAX](https://github.com/CMPUT404/socialdistribution/blob/master/app/scripts/stores/post.js) |
  
 #### Presentation  
 
