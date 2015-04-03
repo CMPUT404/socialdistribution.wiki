@@ -12,7 +12,7 @@
 #### UI/Design  
 [User Interface Samples](https://github.com/CMPUT404/socialdistribution/wiki/UI)
 
-#### Tool Use/Github Directory
+#### Tool Use
 | Git/Github Features | Link |
 | --------| ---- |
 | Open Issues | https://github.com/CMPUT404/socialdistribution/issues |
