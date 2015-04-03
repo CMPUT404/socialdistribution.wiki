@@ -5,6 +5,10 @@
 | Backend | https://github.com/CMPUT404/socialdistribution/tree/master/api |
 | Frontend | https://github.com/CMPUT404/socialdistribution |  
 
+
+#### Testing   
+[[Testing Overview]]  
+
 #### Integration
 
 **Team 9**
@@ -18,6 +22,3 @@
 #### AJAX
 
 [[API]]
-
-#### Testing   
-[[Testing Overview]]
