@@ -24,7 +24,7 @@
 
 #### Web Service API & Documentation  
 [API Overview](https://github.com/CMPUT404/socialdistribution/wiki/API)  
-
+[Node API Endpoints](https://github.com/CMPUT404/socialdistribution/wiki/Node-API-Endpoints)
 
 #### Integration
 
