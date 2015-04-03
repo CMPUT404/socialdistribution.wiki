@@ -29,13 +29,12 @@
 
 #### Web Service Coordination  
 
-**Team 9**
+| Team | Repo |
+| ---- | ---- |
+| Team 9 | [Team Repo](https://github.com/Tamarabyte/cmput410-project) |
+| Team | [Team Repo] (https://github.com/CMPUT410W15/cmput410-project) |
+| Team 5 (us) | [Running Instance](http://socshizzle.divshot.io) |
 
-[Integrating Team Repo](https://github.com/Tamarabyte/cmput410-project)
-
-**Team 5 (Us)**
-
-[Running Instance](http://socshizzle.divshot.io)
 
 #### AJAX
 
