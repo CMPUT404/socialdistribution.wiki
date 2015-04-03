@@ -12,8 +12,8 @@
 #### UI  
 [User Interface Samples](https://github.com/CMPUT404/socialdistribution/wiki/UI)
 
-#### Tool Use  
-| Tool | Link |
+#### Github Directory
+| Git/Github | Link |
 | --------| ---- |
 | Open Issues | https://github.com/CMPUT404/socialdistribution/issues |
 | Closed Issues | https://github.com/CMPUT404/socialdistribution/issues?q=is%3Aissue+is%3Aclosed |
