@@ -47,8 +47,8 @@
 | Profile JSON | [[ Profiles ]] |
 | Timeline JSON | [[ Timeline ]] |  
 | Relationship JSON | [[ Relationships ]] |
-| Front End Posts AJAX Calls | https://github.com/CMPUT404/socialdistribution/blob/master/app/scripts/stores/post.js|
-| Front End Author AJAX Calls | https://github.com/CMPUT404/socialdistribution/blob/master/app/scripts/stores/author.js | 
+| Front End Posts AJAX Calls | [Posts AJAX](https://github.com/CMPUT404/socialdistribution/blob/master/app/scripts/stores/post.js)|
+| Front End Author AJAX Calls | [Author AJAX](https://github.com/CMPUT404/socialdistribution/blob/master/app/scripts/stores/author.js) | 
 
 #### Standards Adherence  
 | Section | Link |
