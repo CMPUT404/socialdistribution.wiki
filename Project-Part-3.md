@@ -39,7 +39,8 @@
 #### AJAX
 | Section | Link |
 | ------- | ---- |
-| API Overview | [[API]] |
+| API Overview | [[Node API Endpoints]] |
+| Node API Overview | [[API]] |
 | Author JSON | [[ Authors ]] |
 | Comment JSON | [[ Comments ]] |
 | Post JSON | [[ Posts ]]  |
