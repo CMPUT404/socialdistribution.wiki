@@ -39,14 +39,15 @@
 #### AJAX
 | Section | Link |
 | ------- | ---- |
-| API Overview | [[Node API Endpoints]] |
-| Node API Overview | [[API]] |
+| API Overview | [[API]] |
+| Node API Overview | [[Node API Endpoints]] |
 | Author JSON | [[ Authors ]] |
 | Comment JSON | [[ Comments ]] |
 | Post JSON | [[ Posts ]]  |
 | Profile JSON | [[ Profiles ]] |
 | Timeline JSON | [[ Timeline ]] |  
 | Relationship JSON | [[ Relationships ]] |
+
 
  
 
