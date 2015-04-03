@@ -51,7 +51,7 @@
 #### Standards Adherence  
 | Section | Link |
 | ------- | ---- |
-| Author Related URLS | (Author)[https://github.com/CMPUT404/socialdistribution/blob/master/api/custom_urls/author.py]|
-| Content Related URLS | (Content)[https://github.com/CMPUT404/socialdistribution/blob/master/api/custom_urls/content.py] |
+| Author Related URLS | [Author](https://github.com/CMPUT404/socialdistribution/blob/master/api/custom_urls/author.py)|
+| Content Related URLS | [Content](https://github.com/CMPUT404/socialdistribution/blob/master/api/custom_urls/content.py) |
  
 
