@@ -9,7 +9,7 @@
 #### Testing   
 [[Testing Overview]]  
 
-#### UI  
+#### UI/Design  
 [User Interface Samples](https://github.com/CMPUT404/socialdistribution/wiki/UI)
 
 #### Tool Use/Github Directory
