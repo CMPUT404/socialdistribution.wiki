@@ -61,8 +61,8 @@
 #### Video  
 
 #### External Resources Used  
-| Resource | Link |
+| Frameworks and Libraries | Link |
 | -------- | ---- |
-| Server Side Frameworks and Libraries | https://github.com/CMPUT404/socialdistribution/blob/master/requirements.txt |
-| Front End Frameworks and Libraries | https://github.com/CMPUT404/socialdistribution/blob/master/package.json |
+| Server Side | https://github.com/CMPUT404/socialdistribution/blob/master/requirements.txt |
+| Front End | https://github.com/CMPUT404/socialdistribution/blob/master/package.json |
 
