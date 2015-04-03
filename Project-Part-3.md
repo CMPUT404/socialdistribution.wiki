@@ -32,7 +32,7 @@
 | Team | Repo |
 | ---- | ---- |
 | Team 9 | [Team Repo](https://github.com/Tamarabyte/cmput410-project) |
-| Team | [Team Repo] (https://github.com/CMPUT410W15/cmput410-project) |
+| Team x | [Team Repo] (https://github.com/CMPUT410W15/cmput410-project) |
 | Team 5 (us) | [Running Instance](http://socshizzle.divshot.io) |
 
 
