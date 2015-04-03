@@ -53,7 +53,15 @@
 | ------- | ---- |
 | Author Related URLS | [Author](https://github.com/CMPUT404/socialdistribution/blob/master/api/custom_urls/author.py)|
 | Content Related URLS | [Content](https://github.com/CMPUT404/socialdistribution/blob/master/api/custom_urls/content.py) |
+| RESTFull API | https://github.com/CMPUT404/socialdistribution/tree/master/api |
+| Front End Separation of Concerns|  https://github.com/CMPUT404/socialdistribution|
  
 #### Presentation  
 
 #### Video  
+
+#### External Resources Used  
+| Section | Link |
+| Server Side Frameworks and Libraries | https://github.com/CMPUT404/socialdistribution/blob/master/requirements.txt |
+| Front End Frameworks and Libraries | https://github.com/CMPUT404/socialdistribution/blob/master/package.json |
+
