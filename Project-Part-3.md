@@ -10,7 +10,7 @@
 [[Testing Overview]]  
 
 #### UI  
-[[UI]]
+[User Interface Samples](https://github.com/CMPUT404/socialdistribution/wiki/UI)
 
 
 #### Integration
