@@ -36,8 +36,10 @@
 | Team 5 (us) | [Running Instance](http://socshizzle.divshot.io) |  
 
 ** Integration Issues/Tickets  
-| Team | Ticket |
+| Team | Issue |
 | ---- | ------ |
+| Team | [Issue]() |
+
 
 
 
