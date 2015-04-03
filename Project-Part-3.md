@@ -53,8 +53,8 @@
 #### Standards Adherence  
 | Section | Link |
 | ------- | ---- |
-| Author Related URLS | [Author](https://github.com/CMPUT404/socialdistribution/blob/master/api/custom_urls/author.py)|
-| Content Related URLS | [Content](https://github.com/CMPUT404/socialdistribution/blob/master/api/custom_urls/content.py) |
+| Author URL Patterns | [Author](https://github.com/CMPUT404/socialdistribution/blob/master/api/custom_urls/author.py)|
+| Content URL Patterns | [Content](https://github.com/CMPUT404/socialdistribution/blob/master/api/custom_urls/content.py) |
 | RESTFull API | [RESTFull API](https://github.com/CMPUT404/socialdistribution/tree/master/api) |
 | Front End Separation of Concerns|  [Front End](https://github.com/CMPUT404/socialdistribution)|
 | Front End Ajax Calls Author | [AJAX](https://github.com/CMPUT404/socialdistribution/blob/master/app/scripts/stores/author.js) |
