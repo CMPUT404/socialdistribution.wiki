@@ -20,7 +20,7 @@
 | Closed Pull Requests | https://github.com/CMPUT404/socialdistribution/pulls?q=is%3Apr+is%3Aclosed |
 | Open Pull Requests | https://github.com/CMPUT404/socialdistribution/pulls?q=is%3Aopen+is%3Apr |   
 | Current Branches | https://github.com/CMPUT404/socialdistribution/branches |  
-| User Stories ||
+| User Stories | https://github.com/CMPUT404/socialdistribution/issues?q=is%3Aissue+label%3Auserstory+is%3Aclosed |
 
 
 #### Web Service API & Documentation  
