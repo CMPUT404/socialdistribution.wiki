@@ -1,5 +1,8 @@
 #### Code Base  
-
+| Section | Link |
+| --------| ---- |
+| Backend | https://github.com/CMPUT404/socialdistribution/tree/master/api |
+| Frontend | https://github.com/CMPUT404/socialdistribution |  
 
 #### Integration
 
