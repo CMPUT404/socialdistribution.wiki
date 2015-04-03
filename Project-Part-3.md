@@ -15,12 +15,12 @@
 #### Tool Use
 | Git/Github Features | Link |
 | --------| ---- |
-| Open Issues | https://github.com/CMPUT404/socialdistribution/issues |
-| Closed Issues | https://github.com/CMPUT404/socialdistribution/issues?q=is%3Aissue+is%3Aclosed |
-| Closed Pull Requests | https://github.com/CMPUT404/socialdistribution/pulls?q=is%3Apr+is%3Aclosed |
-| Open Pull Requests | https://github.com/CMPUT404/socialdistribution/pulls?q=is%3Aopen+is%3Apr |   
-| Current Branches | https://github.com/CMPUT404/socialdistribution/branches |  
-| User Stories **40/40 Completed** | https://github.com/CMPUT404/socialdistribution/issues?q=is%3Aissue+label%3Auserstory+is%3Aclosed |
+| Open Issues | [Open](https://github.com/CMPUT404/socialdistribution/issues) |
+| Closed Issues | [Closed](https://github.com/CMPUT404/socialdistribution/issues?q=is%3Aissue+is%3Aclosed) |
+| Closed Pull Requests | [Closed PRs](https://github.com/CMPUT404/socialdistribution/pulls?q=is%3Apr+is%3Aclosed) |
+| Open Pull Requests | [Open PRs](https://github.com/CMPUT404/socialdistribution/pulls?q=is%3Aopen+is%3Apr) |   
+| Current Branches | [Branches](https://github.com/CMPUT404/socialdistribution/branches) |  
+| User Stories **40/40 Completed** | [User Stories](https://github.com/CMPUT404/socialdistribution/issues?q=is%3Aissue+label%3Auserstory+is%3Aclosed) |
 
 
 #### Web Service API & Documentation  
