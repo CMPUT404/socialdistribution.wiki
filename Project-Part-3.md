@@ -50,7 +50,7 @@
 
 #### Standards Adherence  
 | Section | Link |
-| - | - |
+| ------- | ---- |
 | Author Related URLS | https://github.com/CMPUT404/socialdistribution/blob/master/api/custom_urls/author.py|
 | Content Related URLS | https://github.com/CMPUT404/socialdistribution/blob/master/api/custom_urls/content.py |
  
