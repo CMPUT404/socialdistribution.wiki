@@ -23,6 +23,7 @@
 
 
 #### Web Service API & Documentation  
+[API Overview](https://github.com/CMPUT404/socialdistribution/wiki/API)  
 
 
 #### Integration
