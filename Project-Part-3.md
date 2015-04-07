@@ -60,8 +60,6 @@
 | Front End Separation of Concerns|  [Front End](https://github.com/CMPUT404/socialdistribution/tree/master/app)|
 | Front End Ajax Calls Author | [Author AJAX](https://github.com/CMPUT404/socialdistribution/blob/master/app/scripts/stores/author.js) |
 | Front End Ajax Calls Posts | [Posts AJAX](https://github.com/CMPUT404/socialdistribution/blob/master/app/scripts/stores/post.js) |
- 
-#### Presentation  
 
 #### Video  
 
