@@ -35,9 +35,7 @@
 | Team 8 | [Team Repo] (https://github.com/CMPUT410W15/cmput410-project) |
 | Team 5 (us) | [Running Instance](http://socshizzle.divshot.io) |  
 
-
-
-
+[Foreign API Issues](https://github.com/CMPUT404/socialdistribution/issues/228)
 
 #### AJAX
 | Section | Link |
