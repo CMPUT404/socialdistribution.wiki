@@ -62,6 +62,7 @@
 | Front End Ajax Calls Posts | [Posts AJAX](https://github.com/CMPUT404/socialdistribution/blob/master/app/scripts/stores/post.js) |
 
 #### Video  
+[https://www.youtube.com/watch?v=zDQqr7t1elU](https://www.youtube.com/watch?v=zDQqr7t1elU)
 
 #### External Resources Used  
 | Frameworks and Libraries | Link |
